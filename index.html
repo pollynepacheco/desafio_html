@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desvendando o HTML</title>
+</head>
+<body>
+    <h1 id="desvendando">Desvendando o HTML</h1>
+    <hr/>
+    <p>Este aqui é o diário de bordo sobre a trilha de aprendizado de HTML. E vou compartilhar aqui todos os conhecimentos básicos para se entender sobre os primeiros passos no desenvolvimento do HTML.</p>
+
+    <h2>Índice:</h2>
+    <ul>
+        <li><a href="#introdução">Introdução ao HTML</a></li>
+        <li><a href="#estruturando">Estruturando HTML e Formatações</a></li>
+        <li><a href="#formulários">Formulários HTML</a></li>
+        <li><a href="#mídias">Mídias em HTML</a></li>
+        <li><a href="#tabelas">Tabelas em HTML</a></li>
+        <li><a href="#referências">Referências</a></li>
+    </ul>
+    
+    <h2 id="introdução">Introdução ao HTML</h2>
+    <small><a href="#desvendando">Voltar ao início</a></small>
+
+    <p>O HTML significa <abbr title="HyperText Markup Language ">Linguagem de Marcação de Hipertexto</abbr>, e é basicamente a estrutura, o "esqueleto" de toda página que você vê na internet. Imagine que um site é uma casa: o HTML seriam as paredes, o telhado, as divisões dos cômodos. Sem ele, não há onde colocar a mobília ou pintar as paredes!</p>
+
+    <p>Vimos como um documento HTML é organizado, começando com &lt!DOCTYPE html&gt para indicar o tipo de documento, seguido pela tag &lthtml&gt, que engloba tudo. Dentro do &lthtml&gt, temos duas seções principais:</p>
+
+    <p>&lthead&gt: Essa parte é como o "cérebro" da página. Nela, colocamos informações que não aparecem diretamente para o usuário, mas são cruciais para o navegador e para os mecanismos de busca. Aqui definimos o título da página (&lttitle&gt), que aparece na aba do navegador, e também especificamos a codificação de caracteres (&ltmeta charset="UTF-8"&gt) para garantir que todos os textos sejam exibidos corretamente, sem aqueles caracteres estranhos.</p>
+
+    <p>&ltbody&gt: Essa é a parte visível, o "corpo" da nossa casa. Tudo o que o usuário vê e interage no site – textos, imagens, botões, formulários – está dentro do &ltbody&gt.</p>
+    
+    <p>Aqui foi entendido a importância da estrutura e como o navegador interpreta essas marcações.
+    </p>
+    
+<h2 id="estruturando">Estruturando HTML e Formatações</h2>
+<small><a href="#desvendando">Voltar ao início</a></small>
+
+<p>Aqui a coisa começou a ficar mais interessante! Nesta aula, mergulhamos nas tags que nos permitem estruturar o conteúdo e dar uma cara ao nosso texto. Não é sobre design, mas sim sobre a semântica do conteúdo – ou seja, o que cada parte significa.</p>
+
+<p>Aprendemos a usar os títulos de &lth1&gt a &lth6&gt, que são fundamentais para organizar o conteúdo de uma página, como os títulos de um livro. &lth1&gt é o título mais importante (geralmente o principal da página), e &lth6&gt o menos importante.</p>
+
+<p>Também exploramos diversas tags para formatar o texto:</p>
+
+<ul><li>&ltp&gt: Essencial para criar parágrafos de texto. Cada &ltp&gt inicia um novo parágrafo.</li>
+<li>&ltstrong&gt: Usado para dar ênfase forte a um texto, exibindo-o em negrito.</li>
+<li>&lti&gt: Para texto em itálico, geralmente usado para termos técnicos, nomes científicos ou expressões.</li>
+<li>&ltu&gt: Para texto sublinhado.</li>
+<li>&ltmark&gt: Destaca o texto como se tivéssemos passado um marcador fluorescente nele.</li>
+<li>&ltsmall&gt: Deixa o texto menor, ideal para avisos legais ou informações menos relevantes.</li>
+<li>&ltsub&gt e &ltsup&gt: Para texto subscrito (H<sub>2</sub>O) e sobrescrito (2<sup>3</sup>), ótimos para fórmulas e potências.</li>
+<li>&ltblockquote&gt: Para citar um bloco de texto, geralmente recuado.</li>
+<li>&lthr&gt: Cria uma linha horizontal para separar visualmente seções do conteúdo.</li></ul>
+
+<p>Listas (&ltol&gt e &ltul&gt com &ltli&gt): Aprendemos a criar listas ordenadas (&ltol&gt, com números) e não ordenadas (&ltul&gt, com marcadores), usando &ltli&gt para cada item da lista.</p>
+
+<p>&lta&gt: A tag de link! Ela nos permite navegar entre páginas ou para outros sites. Com o atributo href, indicamos o endereço de destino.</p>
+
+<p>Montamos um "esqueleto" de página usando vários níveis de título, organizamos parágrafos com formatação variada e criamos listas para apresentar informações. Foi aqui que começamos a dar forma real ao nosso conteúdo.</p>
+
+<h2 id="formulários">Formulários HTML</h2>
+<small><a href="#desvendando">Voltar ao início</a></small>
+
+<p>Nesta etapa, mergulhamos na interatividade! Os formulários HTML são a espinha dorsal de qualquer site que precisa coletar informações do usuário – pensa em cadastros, logins, pesquisas, contato.</p>
+
+<p>A tag principal é &ltform&gt, que engloba todos os elementos de entrada de dados. Dentro dela, usamos diversos tipos de campos de entrada com a tag &ltinput&gt, alterando seu comportamento com o atributo type:</p>
+
+<ul><li>text: Para campos de texto simples (nome, e-mail).</li>
+<li>password: Para senhas, que aparecem ocultas.</li>
+<li>submit: Cria um botão para enviar os dados do formulário.</li>
+<li>checkbox: Para selecionar uma ou mais opções de um conjunto.</li>
+<li>radio: Para selecionar apenas uma opção de um conjunto (ex: sexo).</li>
+<li>date: Para selecionar datas.</li>
+<li>number: Para entrada de números.</li>
+<li>Além do &ltinput&gt, outras tags importantes para formulários são:</li>
+<li>&ltlabel&gt: Associa um texto descritivo a um campo de formulário, melhorando a acessibilidade.
+</li>
+<li>&lttextarea&gt: Para campos de texto multi-linhas, como mensagens longas.</li>
+<li>&ltselect&gt e &ltoption&gt: Para criar listas suspensas (dropdowns) onde o usuário escolhe uma opção.</li>
+<li>&ltbutton&gt: Para criar botões mais flexíveis que o input type="submit".</li>
+</ul>
+
+<p>Entendemos aqui como esses elementos se combinam para permitir a interação do usuário com a página.</p>
+
+<h2 id="mídias">Mídias em HTML</h2>
+<small><a href="#desvendando">Voltar ao início</a></small>
+
+<p>Aprendemos aqui a integrar mídias em nossas páginas, tornando-as mais ricas e dinâmicas.</p>
+
+<p>As principais tags que usamos foram:
+<ul>
+<li>&ltimg&gt: Para incorporar imagens. O atributo src aponta para o caminho da imagem, e o alt é fundamental para acessibilidade, fornecendo um texto alternativo caso a imagem não carregue ou para leitores de tela.</li>
+<li>&ltaudio&gt: Permite adicionar áudio às páginas. Você pode incluir controles de reprodução (controls) e até mesmo fazer o áudio tocar automaticamente (autoplay) ou em loop (loop).</li>
+<li>&ltvideo&gt: Similar ao áudio, mas para vídeos. Também possui atributos como controls, autoplay, loop e poster (para uma imagem de capa antes da reprodução).</li>
+</ul></p>
+
+<p>Vimos como esses elementos multimídia podem enriquecer a experiência do usuário.</p>
+
+<h2 id="tabelas">Tabelas em HTML</h2>
+<small><a href="#desvendando">Voltar ao início</a></small>
+
+<p>Por fim, aprendemos a organizar dados de forma estruturada usando tabelas HTML. Elas são perfeitas para exibir informações tabulares, como listas de produtos, horários, dados estatísticos, etc.</p>
+
+<p>As principais tags envolvidas na criação de tabelas são:
+<ul><li>&lttable&gt: A tag que define a tabela como um todo.</li>
+<li>&ltthead&gt: Para o cabeçalho da tabela, onde ficam os títulos das colunas.</li>
+<li>&lttbody&gt: Para o corpo da tabela, onde os dados são exibidos.</li>
+<li>&ltr&gt: Define uma linha na tabela (Table Row).</li>
+<li>&ltth&gt: Define uma célula de cabeçalho (Table Header), geralmente dentro do &ltthead&gt. O texto dentro dela fica em negrito e centralizado por padrão.</li>
+<li>&lttd&gt: Define uma célula de dado (Table Data), o conteúdo real da tabela.</li>
+<li>&lttfoot&gt: Para o rodapé da tabela, útil para totais ou observações.</li></ul></p>
+
+<p>Além disso, vimos os atributos <strong>rowspan</strong> e <strong>colspan</strong> que permitem que uma célula ocupe várias linhas ou colunas, respectivamente, para layouts de tabela mais complexos.</p>
+
+<p>Na prática: Construímos uma tabela simples com cabeçalho e corpo, inserindo algumas linhas e dados. Entendemos como organizar informações de forma clara e legível usando a estrutura tabular do HTML.</p>
+
+<h2 id="referências">Referências</h2>
+<small><a href="#desvendando">Voltar ao início</a></small>
+
+<ul>
+<li>Mozilla Developer Network (MDN) Web Docs. HTML: HyperText Markup Language. Disponível em: <a href="https://developer.mozilla.org/pt-BR/docs/Web/HTML" target="_blank">https://developer.mozilla.org/pt-BR/docs/Web/HTML</a>.</li>
+
+<li>W3Schools Online Web Tutorials. HTML Tutorial. Disponível em: <a href="https://www.w3schools.com/html/default.asp" target="_blank">https://www.w3schools.com/html/default.asp</a>.</li>
+</ul>
+
+</body>
+</html>
